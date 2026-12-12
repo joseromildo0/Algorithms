@@ -6,8 +6,32 @@ struct SLLNode {
 
     T data;
     SLLNode* next;
+    int idx;
 
-    SLLNode(T& d): data(d), next(nullptr) {}
+    SLLNode(const T& d): data(d), next(nullptr), idx(-1) {}
+
+    SLLNode(const SLLNode&) = delete;
+
+    SLLNode& operator=(const SLLNode&) = delete;
+
+    bool operator==(const SLLNode& other) const { 
+        return next == other.next && data == other.data && idx == other.idx; 
+    }
+    bool operator!=(const SLLNode& other) const {
+        return next != other.next || data != other.data || idx != other.idx; 
+    }
+    bool operator>(const SLLNode& other) const {
+        return idx > other.idx;
+    }
+    bool operator<(const SLLNode& other) const {
+        return idx < other.idx;
+    }
+    bool operator>=(const SLLNode& other) const {
+        return idx >= other.idx;
+    }
+    bool operator<=(const SLLNode& other) const {
+        return idx <= other.idx;
+    }
 
 };
 
