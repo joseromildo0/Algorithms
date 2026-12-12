@@ -15,10 +15,10 @@ struct SLLNode {
     SLLNode& operator=(const SLLNode&) = delete;
 
     bool operator==(const SLLNode& other) const { 
-        return next == other.next && data == other.data && idx == other.idx; 
+        return data == other.data && next == other.next && idx == other.idx; 
     }
     bool operator!=(const SLLNode& other) const {
-        return next != other.next || data != other.data || idx != other.idx; 
+        return data != other.data || next != other.next || idx != other.idx; 
     }
     bool operator>(const SLLNode& other) const {
         return idx > other.idx;

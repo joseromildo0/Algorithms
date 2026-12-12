@@ -9,7 +9,31 @@ struct BSTNode {
     BSTNode* right;
     int level;
 
-    BSTNode(T& d): data(d), left(nullptr), right(nullptr), level(0) {}
+    BSTNode(const T& d): data(d), left(nullptr), right(nullptr), level(0) {}
+
+    BSTNode(const BSTNode&) = delete;
+
+    BSTNode& operator=(const BSTNode&) = delete;
+
+    bool operator==(const BSTNode& other) {
+        return data == other.data && right == other.right && left == other.left && level == other.level; 
+    }
+    bool operator!=(const BSTNode& other) const {
+        return data != other.data || right != other.right || left != other.left || level != other.level; 
+    }
+    bool operator>(const BSTNode& other) const {
+        return data > other.data;
+    }
+    bool operator<(const BSTNode& other) const {
+        return data < other.data;
+    }
+    bool operator>=(const BSTNode& other) const {
+        return data >= other.data;
+    }
+    bool operator<=(const BSTNode& other) const {
+        return data <= other.data;
+    }
+
 
 };
 
