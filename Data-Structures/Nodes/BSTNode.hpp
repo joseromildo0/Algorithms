@@ -1,7 +1,7 @@
 #ifndef BSTNODE_HPP
 #define BSTNODE_HPP
 
-template <typename T>
+template<typename T>
 struct BSTNode {
 
     T data;

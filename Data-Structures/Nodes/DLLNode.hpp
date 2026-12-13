@@ -1,7 +1,7 @@
 #ifndef DLLNODE_HPP
 #define DLLNODE_HPP
 
-template <typename T>
+template<typename T>
 struct DLLNode {
 
     T data;
@@ -22,16 +22,16 @@ struct DLLNode {
         return data != other.data || previous !=  other.previous || next != other.next || idx != other.idx; 
     }
     bool operator>(const DLLNode& other) const {
-        return idx > other.idx;
+        return data > other.data;
     }
     bool operator<(const DLLNode& other) const {
-        return idx < other.idx;
+        return data < other.data;
     }
     bool operator>=(const DLLNode& other) const {
-        return idx >= other.idx;
+        return data >= other.data;
     }
     bool operator<=(const DLLNode& other) const {
-        return idx <= other.idx;
+        return data <= other.data;
     }
 };
 

@@ -1,7 +1,7 @@
 #ifndef SLLNODE_HPP
 #define SLLNODE_HPP
 
-template <typename T> 
+template<typename T> 
 struct SLLNode {
 
     T data;
@@ -21,16 +21,16 @@ struct SLLNode {
         return data != other.data || next != other.next || idx != other.idx; 
     }
     bool operator>(const SLLNode& other) const {
-        return idx > other.idx;
+        return data > other.data;
     }
     bool operator<(const SLLNode& other) const {
-        return idx < other.idx;
+        return data < other.data;
     }
     bool operator>=(const SLLNode& other) const {
-        return idx >= other.idx;
+        return data >= other.data;
     }
     bool operator<=(const SLLNode& other) const {
-        return idx <= other.idx;
+        return data <= other.data;
     }
 
 };
