@@ -28,7 +28,7 @@ class SLList {
 
     SLList& operator=(const SLList&) = delete;
 
-    // Destructor and aux funcition
+    // Destructor and aux function
 
     ~SLList() { clear(); }
 
