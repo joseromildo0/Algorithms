@@ -15,10 +15,10 @@ struct DLLNode {
     DLLNode& operator=(const DLLNode&) = delete;
 
     bool operator==(const DLLNode& other) const { 
-        return data == other.data && previous ==  other.previous && next == other.next; 
+        return data == other.data; 
     }
     bool operator!=(const DLLNode& other) const {
-        return data != other.data || previous !=  other.previous || next != other.next; 
+        return data != other.data; 
     }
     bool operator>(const DLLNode& other) const {
         return data > other.data;
