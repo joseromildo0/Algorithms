@@ -8,7 +8,7 @@ struct DLLNode {
     DLLNode* previous;
     DLLNode* next;
 
-    DLLNode(const T& d): data(d), previous(nullptr), next(nullptr), idx(-1) {}
+    DLLNode(const T& d): data(d), previous(nullptr), next(nullptr) {}
 
     DLLNode(const DLLNode&) = delete;
 

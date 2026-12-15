@@ -7,7 +7,7 @@ struct SLLNode {
     T data;
     SLLNode* next;
 
-    SLLNode(const T& d): data(d), next(nullptr), idx(-1) {}
+    SLLNode(const T& d): data(d), next(nullptr) {}
 
     SLLNode(const SLLNode&) = delete;
 

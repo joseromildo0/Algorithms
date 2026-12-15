@@ -8,7 +8,7 @@ struct BSTNode {
     BSTNode* left;
     BSTNode* right;
 
-    BSTNode(const T& d): data(d), left(nullptr), right(nullptr), level(0) {}
+    BSTNode(const T& d): data(d), left(nullptr), right(nullptr) {}
 
     BSTNode(const BSTNode&) = delete;
 
