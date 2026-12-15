@@ -7,7 +7,6 @@ struct DLLNode {
     T data;
     DLLNode* previous;
     DLLNode* next;
-    int idx;
 
     DLLNode(const T& d): data(d), previous(nullptr), next(nullptr), idx(-1) {}
 
@@ -16,10 +15,10 @@ struct DLLNode {
     DLLNode& operator=(const DLLNode&) = delete;
 
     bool operator==(const DLLNode& other) const { 
-        return data == other.data && previous ==  other.previous && next == other.next && idx == other.idx; 
+        return data == other.data && previous ==  other.previous && next == other.next; 
     }
     bool operator!=(const DLLNode& other) const {
-        return data != other.data || previous !=  other.previous || next != other.next || idx != other.idx; 
+        return data != other.data || previous !=  other.previous || next != other.next; 
     }
     bool operator>(const DLLNode& other) const {
         return data > other.data;
