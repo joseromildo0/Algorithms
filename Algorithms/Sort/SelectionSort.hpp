@@ -8,6 +8,7 @@ template <typename T>
 void selectionSort(std::vector<T>& array) {
 
     int n = static_cast<int>(array.size());
+    
     for (int i = 0; i < n - 1; i++) {
         int min = i;
         for (int j = i + 1; j < n; j++) {
